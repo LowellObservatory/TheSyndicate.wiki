@@ -1,1 +1,1 @@
-Welcome to the TheSyndicate wiki!
+-Welcome to the TheSyndicate wiki!
