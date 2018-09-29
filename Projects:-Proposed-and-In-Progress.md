@@ -3,3 +3,4 @@
 * Replacement of the LOUI user interface programs with Python/PyQt5 versions.
 
 [Back to home page](https://github.com/LowellObservatory/TheSyndicate/wiki)
+[Back to home page](https://github.com/LowellObservatory/TheSyndicate/wiki/Home-of-the-Lowell-Software-Syndicate-Wiki)
